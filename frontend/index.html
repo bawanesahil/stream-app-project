@@ -1,0 +1,35 @@
+<body>
+
+<h2>Day 4 - WebRTC Video Call</h2>
+
+<div>
+  <video id="localVideo" autoplay playsinline muted width="300"></video>
+
+  <video id="remoteVideo" autoplay playsinline width="300"></video>
+</div>
+
+<br>
+
+<br><br>
+
+<button onclick="startCamera()">Start Camera</button>
+
+<button onclick="startCall()">Start Call</button>
+
+<button onclick="toggleMic()">Mute Mic</button>
+
+<button onclick="toggleCamera()">Camera Off</button>
+
+<button onclick="leaveCall()">Leave Call</button>
+
+<hr>
+
+<div>
+  <input id="msgInput" placeholder="Type message">
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<div id="chatBox"></div>
+<script src="app.js"></script>
+
+</body>
